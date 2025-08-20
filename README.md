@@ -1,4 +1,4 @@
-# GophKeeper - Password Manager
+# Go - Password Manager
 
 GophKeeper is a secure client-server password manager system that allows users to safely store and synchronize their private data including passwords, text data, binary files, and bank card information.
 
