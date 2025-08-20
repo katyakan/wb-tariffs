@@ -85,7 +85,3 @@ make build-all
 ```bash
 go test ./... -v -cover
 ```
-
-## License
-
-MIT License
